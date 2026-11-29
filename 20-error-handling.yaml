@@ -7,4 +7,9 @@
     command: id roboshop
     register: user_output
     ignore_errors: true
-    
+
+  - name: print the output 
+    debug:
+      msg: "{{ user_output }}"
+
+  
